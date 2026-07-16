@@ -123,6 +123,12 @@ publications:
     type: px4_msgs::msg::InputRc
     rate_limit: 10.
 
+# Added these two publications for the x500_docking model
+  - topic: vehicle_odometry
+    type: px4_msgs::msg::VehicleOdometry
+  - topic: distance_sensor
+    type: px4_msgs::msg::DistanceSensor
+
 # Create uORB::Publication
 subscriptions:
   - topic: /fmu/in/register_ext_component_request
