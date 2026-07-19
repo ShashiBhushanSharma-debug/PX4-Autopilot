@@ -124,9 +124,9 @@ publications:
     rate_limit: 10.
 
 # Added these two publications for the x500_docking model
-  - topic: vehicle_odometry
+  - topic: /fmu/out/vehicle_odometry
     type: px4_msgs::msg::VehicleOdometry
-  - topic: distance_sensor
+  - topic: /fmu/out/distance_sensor
     type: px4_msgs::msg::DistanceSensor
 
 # Create uORB::Publication
